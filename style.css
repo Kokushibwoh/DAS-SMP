@@ -1,0 +1,134 @@
+<link rel="stylesheet" href="style.css">
+/* ======== RESET BASIQUE ======== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ======== BODY ======== */
+body {
+    background-color: #0d0d0d; /* noir profond */
+    color: #f0f0f0; /* texte clair */
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* ======== TITRES ======== */
+h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+    color: #ff4c4c; /* rouge gaming */
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.5em;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #4cc9f0; /* bleu moderne */
+}
+
+/* ======== PARAGRAPHES ======== */
+p {
+    margin-bottom: 15px;
+}
+
+/* ======== IMAGES ======== */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 76, 76, 0.3);
+}
+
+/* ======== LIENS ======== */
+a {
+    color: #ff4c4c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ======== BOUTONS ======== */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+/* Discord */
+.btn.discord {
+    background-color: #7289da;
+    color: white;
+}
+
+.btn.discord:hover {
+    background-color: #5b6eae;
+}
+
+/* Ko-fi / Donate */
+.btn.donate {
+    background-color: #ff5e99;
+    color: white;
+}
+
+.btn.donate:hover {
+    background-color: #e04a81;
+}
+
+/* YouTube */
+.btn.youtube {
+    background-color: #ff0000;
+    color: white;
+}
+
+.btn.youtube:hover {
+    background-color: #cc0000;
+}
+
+/* ======== SECTION SUPPORT ======== */
+section.support {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+}
+
+/* ======== ESPACEMENT SPÉCIAL ======== */
+p.spacer {
+    margin-top: 20px;
+}
+
+/* ======== HR ======== */
+hr {
+    border: 1px solid #333;
+    margin: 30px 0;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.5em;
+    }
+
+    h2 {
+        font-size: 1.2em;
+    }
+
+    .btn {
+        padding: 6px 12px;
+        font-size: 0.9em;
+    }
+}
